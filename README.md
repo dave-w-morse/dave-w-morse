@@ -28,5 +28,3 @@ I'm using this space to ship the work instead of describing it.
 
 - LinkedIn: www.linkedin.com/in/davemorse
 - Email: dave.morse@gmail.com
-
-<img width="400" height="400" alt="i-saw-that-jesus" src="https://github.com/user-attachments/assets/da957946-c075-454a-b0d8-3906accd1b08" />
